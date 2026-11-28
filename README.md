@@ -1,4 +1,16 @@
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=gradient&customColorList=12,24,30,14&text=Ömer%20Erdem&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Full-Stack%20Developer&descAlignY=58"/>
+
+<div align="center">
+
+<a href="https://akademi.altaysec.com.tr/u/omerdem555?ref=omerdem555&utm_source=github&utm_medium=rozet">
+  <img
+    src="https://akademi.altaysec.com.tr/rozet/omerdem555.svg"
+    alt="AltaySec Akademi Rozeti"
+  />
+</a>
+
+</div>
 
 <div align="center">
 
@@ -11,6 +23,7 @@
 <h2 align="center">
 About Me
 </h2>
+
 <p>
 Software Engineering • Backend • Mobile • AI
 </p>
